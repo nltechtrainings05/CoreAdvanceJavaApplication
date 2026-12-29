@@ -1,7 +1,7 @@
 package enums;
 
 public enum Laptop {
-    MacBook(2000), Dell(500), HP(700), Lenovo;
+    MacBook(2000), Dell(500), HP(650), Lenovo;
 
     private int price;
 
