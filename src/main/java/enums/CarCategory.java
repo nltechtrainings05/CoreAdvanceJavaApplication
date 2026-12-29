@@ -1,5 +1,5 @@
 package enums;
 
 public enum CarCategory {
-    Hatchback, Sedan, Xuv
+    Hatchback, Sedan, Suv2
 }
